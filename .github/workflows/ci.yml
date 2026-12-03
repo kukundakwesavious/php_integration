@@ -17,10 +17,13 @@ jobs:
         uses: shivammathur/setup-php@v2
         with:
           php-version: '8.3'
+          tools: composer
 
       - name: Check PHP version
         run: php --version
 
+      - name: Install dependencies
+        run: composer install --no-interaction --prefer-dist
+
       - name: Run PHP tests
         run: php test.php
-

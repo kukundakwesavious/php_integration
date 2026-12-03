@@ -1,0 +1,8 @@
+
+{
+    "name": "student/php-integration",
+    "description": "PHP project demonstrating continuous integration",
+    "type": "project",
+    "require": {}
+}
+
