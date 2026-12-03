@@ -1,0 +1,26 @@
+
+name: PHP Continuous Integration
+
+on:
+  push:
+
+jobs:
+  php-tests:
+    name: Run PHP Tests
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+
+      - name: Check PHP version
+        run: php --version
+
+      - name: Run PHP tests
+        run: php test.php
+
